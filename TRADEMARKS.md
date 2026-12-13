@@ -1,6 +1,6 @@
 # Trademarks
 
-"Lightvien", "LightOS", "NGENARCH" and the Lightvien logo are trademarks / brand
+"Lightvien", "LightvienOS", "NGENARCH" and the Lightvien logo are trademarks / brand
 identifiers of exaspot. The source license does not grant any right to use them.
 
 Allowed: factual references such as "based on Lightvien by exaspot" or "compatible
