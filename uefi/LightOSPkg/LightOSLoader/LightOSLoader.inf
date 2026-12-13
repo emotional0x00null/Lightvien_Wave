@@ -1,0 +1,33 @@
+# Copyright © 2026 exaspot™ LightOS™.  All Rights Reserved.
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = LightOSLoader
+  FILE_GUID                      = 402d99dd-74bc-45cb-9b08-09973184293a
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  LightOSLoader.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  LightOSPkg/LightOSPkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+  UefiBootServicesTableLib
+  DevicePathLib
+  MemoryAllocationLib
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid
+  gEfiLoadedImageProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+
+[Guids]
+  gEfiFileInfoGuid
+
+[Depex]
+  TRUE

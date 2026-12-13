@@ -1,0 +1,7 @@
+# Copyright © 2026 exaspot™ LightOS™.  All Rights Reserved.
+[Defines]
+  DEC_SPECIFICATION              = 0x00010005
+  PACKAGE_NAME                   = LightOSPkg
+  PACKAGE_GUID                   = 9b0c2c1d-86c9-4c7a-95df-c7ca3bf935d1
+  PACKAGE_VERSION                = 1.0
+

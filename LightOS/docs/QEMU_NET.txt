@@ -1,0 +1,24 @@
+LightOS Ağ Desteği — QEMU Komutu
+===================================
+
+Windows (PowerShell):
+  "C:\Program Files\qemu\qemu-system-x86_64.exe" -hda lightdisk.img `
+    -cdrom LightOS.iso -m 256M -vga std `
+    -device rtl8139,netdev=n0 `
+    -netdev user,id=n0
+
+Linux:
+  qemu-system-x86_64 -cdrom LightOS.iso -hda lightdisk.img -m 256M -vga std \
+    -device rtl8139,netdev=n0 \
+    -netdev user,id=n0
+
+VirtualBox:
+  Ağ → Bağdaştırıcı 1 → PCnet-PCI II (Am79C970A)
+  (RTL8139 VBox'ta desteklenmiyor, PCnet kullan)
+  NOT: VBox için ayrı PCnet sürücüsü gerekli
+
+Browser'da kullanım:
+  http://example.com        → gerçek internet
+  http://93.184.216.34      → IP direkt
+  about:home                → yerel sayfa
+  file://Users/Default/x   → VFS dosyası

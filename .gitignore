@@ -1,0 +1,36 @@
+# Build artifacts
+*.o
+*.bin
+*.iso
+*.img
+*.vdi
+*.vmdk
+*.elf
+
+# Structured build output
+build/
+
+# GRUB iso root
+iso_root/
+
+# Local settings (copy .lightos.env.example)
+.lightos.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Closed source — kernel ve shell kaynak kodu
+kernel/init.c
+kernel/kernel.c
+shell.cpp
+
+# Debug
+*.log

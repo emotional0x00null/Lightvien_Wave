@@ -1,0 +1,42 @@
+# Copyright © 2026 exaspot™ LightOS™.  All Rights Reserved.
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  release:
+    types: [ created ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y nasm gcc g++ binutils python3 grub-pc-bin grub-common xorriso mtools
+
+      # Compiles the kernel and every user program. The raw disk image (tools/make_disk_image.sh)
+      # needs root, loop devices and optionally EDK II, so CI builds a GRUB ISO instead.
+      - name: Build kernel and user programs
+        run: LIGHTOS_STOP_BEFORE_IMAGE=1 bash build.sh
+
+      - name: Build ISO
+        run: bash tools/make_iso.sh LightOS.iso
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LightOS-iso
+          path: LightOS.iso
+
+      - name: Upload to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: LightOS.iso
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

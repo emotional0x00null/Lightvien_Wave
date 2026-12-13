@@ -1,0 +1,1 @@
+Boot splash artwork: lload.gif is the generated two-ended chasing-ring animation; lloadp.png is the centered LightOS logo. With EDK2_DIR set, build.sh packs both files and installs them in the EFI System Partition.
