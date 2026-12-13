@@ -6,12 +6,8 @@
 
 > A bare-metal x86 operating system built from scratch — no Linux, no POSIX, pure metal.
 
-![LightOS Boot](https://img.shields.io/badge/arch-x86--64-blue)
-![Language](https://img.shields.io/badge/lang-C%2B%2B%20%2B%20ASM-orange)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Boot](https://img.shields.io/badge/boot-GRUB%20Multiboot1-yellow)
+<img width="1024" height="767" alt="Ekran görüntüsü 2026-12-13 213855" src="https://github.com/user-attachments/assets/e6d7b680-84f0-4ae4-b4dc-81d59b4e90a9" />
 
----
 
 ## Features
 
